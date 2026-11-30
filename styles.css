@@ -276,3 +276,17 @@ button:focus-visible {
   object-fit: contain;
   display: block;
   }
+.site-header {
+  overflow: hidden;
+}
+
+.header-content {
+  min-height: 64px;
+}
+
+.logo-img {
+  height: 36px !important;
+  width: auto !important;
+  max-width: 140px !important;
+  display: block;
+    }
